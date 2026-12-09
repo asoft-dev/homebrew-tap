@@ -2,10 +2,10 @@ cask "spatiaw" do
   version :latest
   sha256 :no_check
 
-  url "https://spatiaw.online/mac/Spatiaw.dmg"
+  url "https://spatiaw.com/mac/Spatiaw.dmg"
   name "Spatiaw"
   desc "Open and control your app windows on Apple Vision Pro and iPad"
-  homepage "https://spatiaw.online/"
+  homepage "https://spatiaw.com/"
 
   depends_on macos: :sequoia
 
