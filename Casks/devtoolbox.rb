@@ -1,6 +1,6 @@
 cask "devtoolbox" do
-  version "1.0.4"
-  sha256 "7075a90f3a0a1e8576e3e937bae52c02ee5413cf044163455abad38be62fa4db"
+  version "1.0.5"
+  sha256 "2b113bd8778b790f96659fc6610da6123692321db73a2e3e9251d9770e45d650"
 
   url "https://asoft.dev/toolbox/mac/DevToolbox-#{version}.dmg"
   name "DevToolbox"
